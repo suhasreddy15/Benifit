@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f97316;
+  /* Orange for Admin separation */
+  --color-primary-hover: #ea580c;
+  --color-secondary: #0f172a;
+  --color-success: #10b981;
+  --color-error: #ef4444;
+  --color-bg-canvas: #f8fafc;
+  --color-bg-surface: #ffffff;
+  --color-border-subtle: #e2e8f0;
+  --color-text-main: #0f172a;
+  --color-text-muted: #64748b;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-canvas text-text-main font-sans min-h-screen;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-lg font-medium transition-all duration-200 cursor-pointer border-none text-sm no-underline;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white shadow-sm hover:bg-primary-hover;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-text-main border border-border-subtle shadow-sm hover:bg-slate-50;
+  }
+
+  .card {
+    @apply bg-bg-surface border border-border-subtle rounded-xl shadow-sm p-6;
+  }
+
+  .form-label {
+    @apply block mb-1.5 text-text-main text-sm font-semibold;
+  }
+
+  .form-input {
+    @apply w-full px-3 py-2 bg-white border border-border-subtle rounded-lg text-text-main outline-none transition-colors duration-200 focus:border-primary focus:ring-1 focus:ring-primary;
+  }
+}
